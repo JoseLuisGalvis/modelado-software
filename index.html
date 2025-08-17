@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Modelado de Software con UML — Landing</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- AOS Animations -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      rel="stylesheet"
+    />
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-diagram-3-fill me-2"></i> UML Notes
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <!-- Menu a la derecha -->
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#hero">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#definiciones">Definiciones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#diagramas">Diagramas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#proceso">Proceso Mental</a>
+            </li>
+            <!-- Icono Dark Mode -->
+            <li class="nav-item ms-3">
+              <!-- Botón dark/light -->
+              <a href="#" id="darkModeToggle" class="nav-link">
+                <i
+                  id="darkIcon"
+                  class="bi bi-moon-fill"
+                  style="color: #0d6efd; font-size: 1.2rem"
+                ></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="content container" data-aos="fade-up">
+        <h1 class="hero-title fw-extrabold mt-3">
+          UML para modelar con claridad
+        </h1>
+        <p class="hero-lead mx-auto">
+          Este apunte visual te guía por definiciones, diagramas clave y el
+          proceso mental de modelado.
+        </p>
+      </div>
+    </header>
+
+    <!-- DEFINICIONES -->
+    <section id="definiciones" class="py-5 min-vh-80 d-flex align-items-center">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-10" data-aos="fade-up">
+            <h2 class="section-title display-6 text-center mb-4">
+              Definiciones esenciales
+            </h2>
+            <p class="text-center mb-4">
+              Lo mínimo vital para hablar el mismo idioma entre negocio y equipo
+              técnico.
+            </p>
+            <div class="accordion surface shadow-soft" id="accordionDef">
+              <!-- 1. Modelado -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="def1">
+                  <button
+                    class="accordion-button fw-semibold"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#c1"
+                    aria-expanded="true"
+                    aria-controls="c1"
+                  >
+                    1) Modelado
+                  </button>
+                </h2>
+                <div
+                  id="c1"
+                  class="accordion-collapse collapse show"
+                  aria-labelledby="def1"
+                  data-bs-parent="#accordionDef"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>Modelar</strong> es
+                      <em>abstraer la realidad</em> usando el
+                      <strong>lenguaje del negocio</strong>: identificar
+                      conceptos, relaciones y comportamientos relevantes,
+                      dejando fuera lo accesorio. No son pantallas ni tablas:
+                      son ideas compartidas.
+                    </p>
+                    <ul class="mb-0">
+                      <li>
+                        Artefactos típicos: <em>casos de uso</em>,
+                        <em>modelo de dominio (clases)</em>,
+                        <em>actividades</em>, <em>secuencia</em>.
+                      </li>
+                      <li>
+                        Objetivo: alinear vocabulario y reducir ambigüedades.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- 2. Diseño -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="def2">
+                  <button
+                    class="accordion-button collapsed fw-semibold"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#c2"
+                    aria-expanded="false"
+                    aria-controls="c2"
+                  >
+                    2) Diseño
+                  </button>
+                </h2>
+                <div
+                  id="c2"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="def2"
+                  data-bs-parent="#accordionDef"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>Diseñar</strong> es
+                      <em>decidir la solución técnica</em> que implementará el
+                      modelo: arquitectura, componentes, APIs, persistencia,
+                      patrones. UML puede documentar estas decisiones
+                      (componentes, despliegue, secuencias entre capas).
+                    </p>
+                    <ul class="mb-0">
+                      <li>
+                        Transforma el “qué” del modelo en el “cómo” técnico.
+                      </li>
+                      <li>
+                        Busca calidad: mantenibilidad, escalabilidad,
+                        simplicidad.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- 3. Desarrollo -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="def3">
+                  <button
+                    class="accordion-button collapsed fw-semibold"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#c3"
+                    aria-expanded="false"
+                    aria-controls="c3"
+                  >
+                    3) Desarrollo
+                  </button>
+                </h2>
+                <div
+                  id="c3"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="def3"
+                  data-bs-parent="#accordionDef"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>Desarrollar</strong> es
+                      <em>construir en código</em>: escribir, probar, integrar y
+                      desplegar usando el stack elegido (Flutter/Dart,
+                      Java/Spring, React/Node, C#/ASP.NET, etc.). UML no
+                      programa: <em>comunica</em>.
+                    </p>
+                    <ul class="mb-0">
+                      <li>Incluye pruebas, CI/CD y observabilidad.</li>
+                      <li>
+                        El código es la fuente de verdad de la implementación.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- 4. UML y para qué se usa -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="def4">
+                  <button
+                    class="accordion-button collapsed fw-semibold"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#c4"
+                    aria-expanded="false"
+                    aria-controls="c4"
+                  >
+                    4) UML y ¿para qué se usa?
+                  </button>
+                </h2>
+                <div
+                  id="c4"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="def4"
+                  data-bs-parent="#accordionDef"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      <strong>UML</strong> es un
+                      <em>lenguaje visual estándar</em> para
+                      <strong>especificar, visualizar y documentar</strong>
+                      sistemas. Sirve para análisis (entender el problema) y
+                      diseño (documentar decisiones). No reemplaza al código.
+                    </p>
+                    <ul class="mb-0">
+                      <li>Ventajas: claridad, alineación, trazabilidad.</li>
+                      <li>
+                        Enfoque: “<em>Just enough UML</em>”: lo necesario para
+                        decidir bien.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- 5. Modelo de Dominio -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="def5">
+                  <button
+                    class="accordion-button collapsed fw-semibold"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#c5"
+                    aria-expanded="false"
+                    aria-controls="c5"
+                  >
+                    5) Modelo de Dominio
+                  </button>
+                </h2>
+                <div
+                  id="c5"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="def5"
+                  data-bs-parent="#accordionDef"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Representación conceptual del <strong>negocio</strong>:
+                      entidades, atributos y <strong>relaciones</strong> entre
+                      ellas (sin pantallas ni bases de datos). Base del diagrama
+                      de clases y del glosario compartido.
+                    </p>
+                    <p class="mb-0">
+                      <strong>Ejemplo:</strong> <code>Cliente</code> — crea →
+                      <code>Reclamo</code> — contiene → <code>Adjunto</code>;
+                      <code>Reclamo</code> tiene <code>Estado</code>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAGRAMAS HEADER -->
+    <section id="diagramas" class="py-4">
+      <div class="container">
+        <div class="text-center" data-aos="zoom-in">
+          <h2 class="section-title display-6 mb-1">Diagramas clave</h2>
+          <p class="text-center">
+            Alternamos texto e ilustración izquierda/derecha para una lectura
+            amena.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.1 CASOS DE USO -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6" data-aos="fade-right">
+            <h3 class="fw-bold mb-3">
+              <span
+                class="badge bg-primary-subtle text-primary-emphasis border border-soft me-2"
+                >3</span
+              >
+              Casos de Uso
+            </h3>
+            <p>
+              Describen <strong>quién</strong> (actores) y
+              <strong>para qué</strong> (objetivos) interactúa con el sistema.
+              Hablan en <em>lenguaje de negocio</em> y delimitan alcance.
+            </p>
+            <ul>
+              <li>
+                Elementos: Actor, Caso de uso, relaciones
+                <code>include</code>/<code>extend</code>.
+              </li>
+              <li>Útiles para priorizar y definir criterios de aceptación.</li>
+            </ul>
+            <p class="mb-0">
+              <strong>Ejemplo:</strong> Cliente → <em>Registrar reclamo</em>;
+              Agente → <em>Actualizar estado</em>.
+            </p>
+            <p class="criteria">
+              <strong>Criterio:</strong> Cuando necesites delimitar quién hace
+              qué y los objetivos del sistema, usando lenguaje de negocio y
+              priorizando funcionalidades.
+            </p>
+          </div>
+          <div class="col-md-6" data-aos="fade-left">
+            <figure class="illus p-3">
+              <!-- Ilustración simple de casos de uso -->
+              <svg
+                viewBox="0 0 640 360"
+                width="100%"
+                height="100%"
+                role="img"
+                aria-label="Diagrama de casos de uso"
+              >
+                <defs>
+                  <style>
+                    .a {
+                      fill: #cfe2ff;
+                      stroke: #6ea8fe;
+                      stroke-width: 2;
+                    }
+                    .t {
+                      font: 14px Inter, Arial, sans-serif;
+                      fill: currentColor;
+                    }
+                  </style>
+                </defs>
+                <rect x="0" y="0" width="640" height="360" fill="none" />
+                <!-- Actor -->
+                <circle
+                  cx="80"
+                  cy="70"
+                  r="20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+                <line
+                  x1="80"
+                  y1="90"
+                  x2="80"
+                  y2="150"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+                <line
+                  x1="60"
+                  y1="110"
+                  x2="100"
+                  y2="110"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+                <line
+                  x1="80"
+                  y1="150"
+                  x2="60"
+                  y2="190"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+                <line
+                  x1="80"
+                  y1="150"
+                  x2="100"
+                  y2="190"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+                <text class="t" x="42" y="215">Cliente</text>
+                <!-- Casos -->
+                <ellipse class="a" cx="360" cy="110" rx="120" ry="40" />
+                <text class="t" x="295" y="115">Registrar reclamo</text>
+                <ellipse class="a" cx="420" cy="230" rx="120" ry="40" />
+                <text class="t" x="355" y="235">Consultar estado</text>
+                <!-- Líneas -->
+                <line
+                  x1="100"
+                  y1="120"
+                  x2="240"
+                  y2="110"
+                  stroke="currentColor"
+                  stroke-dasharray="4 4"
+                />
+                <line
+                  x1="110"
+                  y1="160"
+                  x2="300"
+                  y2="225"
+                  stroke="currentColor"
+                  stroke-dasharray="4 4"
+                />
+              </svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.2 CLASES (invertido en desktop) -->
+    <section class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6 order-md-2" data-aos="fade-left">
+            <h3 class="fw-bold mb-3">
+              <span
+                class="badge bg-primary-subtle text-primary-emphasis border border-soft me-2"
+                >4</span
+              >
+              Clases (Modelo de Dominio)
+            </h3>
+            <p>
+              Definen los <strong>conceptos del negocio</strong>, sus atributos
+              y relaciones. Sirven de base para el diseño e implementación.
+            </p>
+            <ul>
+              <li>Relaciones: asociación, herencia, agregación/composición.</li>
+              <li>Expresan reglas y cardinalidades (1..*, 0..1, etc.).</li>
+            </ul>
+            <p class="mb-0">
+              <strong>Ejemplo:</strong> <code>Cliente</code> — crea →
+              <code>Reclamo</code> — contiene → <code>Adjunto</code>;
+              <code>Reclamo</code> tiene <code>EstadoReclamo</code>.
+            </p>
+            <p class="criteria">
+              <strong>Criterio:</strong> Cuando necesites representar la
+              estructura de datos y reglas del negocio, sirviendo de base para
+              diseño e implementación.
+            </p>
+          </div>
+          <div class="col-md-6 order-md-1" data-aos="fade-right" id="clases">
+            <figure class="illus p-3">
+              <!-- Ilustración simple de clases -->
+              <svg
+                viewBox="0 0 640 360"
+                width="100%"
+                height="100%"
+                role="img"
+                aria-label="Diagrama de clases"
+              >
+                <defs>
+                  <style>
+                    .box {
+                      fill: #fff;
+                      stroke: #ced4da;
+                    }
+                    .cap {
+                      fill: #cfe2ff;
+                      stroke: #6ea8fe;
+                    }
+                    .t {
+                      font: 12px Inter, Arial, sans-serif;
+                      fill: currentColor;
+                    }
+                  </style>
+                </defs>
+                <rect width="640" height="360" fill="none" />
+                <!-- Clase Cliente -->
+                <rect class="cap" x="60" y="40" width="180" height="28" />
+                <rect class="box" x="60" y="68" width="180" height="60" />
+                <rect class="box" x="60" y="128" width="180" height="52" />
+                <text class="t" x="120" y="59">Cliente</text>
+                <text class="t" x="70" y="85">+ id: UUID</text>
+                <text class="t" x="70" y="103">+ nombre: String</text>
+                <text class="t" x="70" y="121">+ email: Email</text>
+                <text class="t" x="70" y="146">+ registrarReclamo()</text>
+
+                <!-- Clase Reclamo -->
+                <rect class="cap" x="380" y="40" width="200" height="28" />
+                <rect class="box" x="380" y="68" width="200" height="60" />
+                <rect class="box" x="380" y="128" width="200" height="52" />
+                <text class="t" x="455" y="59">Reclamo</text>
+                <text class="t" x="390" y="85">+ id: UUID</text>
+                <text class="t" x="390" y="103">+ asunto: String</text>
+                <text class="t" x="390" y="121">+ estado: EstadoReclamo</text>
+                <text class="t" x="390" y="146">+ cambiarEstado()</text>
+
+                <!-- Clase Adjunto -->
+                <rect class="cap" x="420" y="230" width="160" height="28" />
+                <rect class="box" x="420" y="258" width="160" height="60" />
+                <text class="t" x="475" y="249">Adjunto</text>
+                <text class="t" x="430" y="276">+ url: URI</text>
+                <text class="t" x="430" y="294">+ tipo: MIME</text>
+
+                <!-- Relaciones -->
+                <line x1="240" y1="98" x2="380" y2="98" stroke="currentColor" />
+                <text class="t" x="300" y="90">1</text>
+                <text class="t" x="350" y="90">*</text>
+                <line
+                  x1="480"
+                  y1="180"
+                  x2="500"
+                  y2="230"
+                  stroke="currentColor"
+                />
+                <text class="t" x="470" y="205">0..*</text>
+              </svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.3 ACTIVIDADES -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6" data-aos="fade-right">
+            <h3 class="fw-bold mb-3">
+              <span
+                class="badge bg-primary-subtle text-primary-emphasis border border-soft me-2"
+                >5</span
+              >
+              Actividades
+            </h3>
+            <p>
+              Representan el <strong>flujo de trabajo</strong> y sus decisiones.
+              Excelentes para acordar algoritmos y excepciones sin mirar código.
+            </p>
+            <ul>
+              <li>
+                Elementos: Inicio/Fin, Actividades, Decisiones, Paralelo
+                (fork/join).
+              </li>
+              <li>
+                Swimlanes para responsabilidades (Cliente, Web, Servicio,
+                Agente).
+              </li>
+            </ul>
+            <p class="mb-0">
+              <strong>Ejemplo:</strong> Capturar → Validar → ¿Adjuntos? →
+              (Guardar) → Crear reclamo → Notificar.
+            </p>
+            <p class="criteria">
+              <strong>Criterio:</strong> Cuando quieras visualizar procesos y
+              decisiones del flujo de trabajo, asignando responsabilidades y
+              detectando excepciones antes de implementar.
+            </p>
+          </div>
+          <div class="col-md-6" data-aos="fade-left" id="actividades">
+            <figure class="illus p-3">
+              <!-- Ilustración simple de actividad -->
+              <svg
+                viewBox="0 0 640 360"
+                width="100%"
+                height="100%"
+                role="img"
+                aria-label="Diagrama de actividades"
+              >
+                <defs>
+                  <style>
+                    .node {
+                      fill: #fff;
+                      stroke: #ced4da;
+                    }
+                    .start {
+                      fill: #198754;
+                    }
+                    .end {
+                      fill: #dc3545;
+                    }
+                    .t {
+                      font: 12px Inter, Arial, sans-serif;
+                      fill: currentColor;
+                    }
+                  </style>
+                </defs>
+                <rect width="640" height="360" fill="none" />
+                <circle cx="60" cy="60" r="10" class="start" />
+                <rect
+                  x="120"
+                  y="40"
+                  width="160"
+                  height="40"
+                  rx="8"
+                  class="node"
+                />
+                <text class="t" x="140" y="65">Capturar datos</text>
+                <rect
+                  x="320"
+                  y="40"
+                  width="160"
+                  height="40"
+                  rx="8"
+                  class="node"
+                />
+                <text class="t" x="360" y="65">Validar</text>
+                <polygon points="520,60 540,40 560,60 540,80" class="node" />
+                <text class="t" x="515" y="100">¿Adjuntos?</text>
+                <rect
+                  x="420"
+                  y="160"
+                  width="160"
+                  height="40"
+                  rx="8"
+                  class="node"
+                />
+                <text class="t" x="445" y="185">Guardar adjuntos</text>
+                <rect
+                  x="140"
+                  y="160"
+                  width="160"
+                  height="40"
+                  rx="8"
+                  class="node"
+                />
+                <text class="t" x="165" y="185">Crear reclamo</text>
+                <rect
+                  x="140"
+                  y="240"
+                  width="160"
+                  height="40"
+                  rx="8"
+                  class="node"
+                />
+                <text class="t" x="160" y="265">Notificar cliente</text>
+                <circle cx="340" cy="260" r="10" class="end" />
+                <!-- Arcos -->
+                <line x1="70" y1="60" x2="120" y2="60" stroke="currentColor" />
+                <line x1="280" y1="60" x2="320" y2="60" stroke="currentColor" />
+                <line x1="480" y1="60" x2="520" y2="60" stroke="currentColor" />
+                <line
+                  x1="560"
+                  y1="60"
+                  x2="560"
+                  y2="180"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="560"
+                  y1="180"
+                  x2="580"
+                  y2="180"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="580"
+                  y1="180"
+                  x2="580"
+                  y2="200"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="580"
+                  y1="200"
+                  x2="560"
+                  y2="200"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="560"
+                  y1="200"
+                  x2="500"
+                  y2="200"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="540"
+                  y1="80"
+                  x2="540"
+                  y2="200"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="540"
+                  y1="200"
+                  x2="420"
+                  y2="200"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="540"
+                  y1="60"
+                  x2="300"
+                  y2="180"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="300"
+                  y1="180"
+                  x2="300"
+                  y2="180"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="300"
+                  y1="180"
+                  x2="300"
+                  y2="260"
+                  stroke="currentColor"
+                />
+                <line
+                  x1="300"
+                  y1="260"
+                  x2="340"
+                  y2="260"
+                  stroke="currentColor"
+                />
+              </svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.4 SECUENCIA (invertido en desktop) -->
+    <section class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6 order-md-2" data-aos="fade-left">
+            <h3 class="fw-bold mb-3">
+              <span
+                class="badge bg-primary-subtle text-primary-emphasis border border-soft me-2"
+                >6</span
+              >
+              Secuencia
+            </h3>
+            <p>
+              Muestra <strong>mensajes en el tiempo</strong> entre
+              objetos/servicios. Ayuda a definir contratos (métodos/APIs), orden
+              y responsabilidades.
+            </p>
+            <ul>
+              <li>
+                Elementos: lifelines, mensajes síncronos/asíncronos, retornos.
+              </li>
+              <li>Útil para detectar acoplamientos y puntos de fallo.</li>
+            </ul>
+            <p class="mb-0">
+              <strong>Ejemplo:</strong> Cliente → Web → ServicioReclamos →
+              Repositorio / Notificador → Cliente.
+            </p>
+            <p class="criteria">
+              <strong>Criterio:</strong> Cuando necesites detallar la
+              interacción temporal entre objetos, clarificando el flujo de
+              mensajes y la secuencia de acciones del sistema.
+            </p>
+          </div>
+          <div class="col-md-6 order-md-1" data-aos="fade-right">
+            <figure class="illus p-3">
+              <!-- Ilustración simple de secuencia -->
+              <svg
+                viewBox="0 0 640 360"
+                width="100%"
+                height="100%"
+                role="img"
+                aria-label="Diagrama de secuencia"
+              >
+                <defs>
+                  <style>
+                    .life {
+                      stroke: #adb5bd;
+                    }
+                    .t {
+                      font: 12px Inter, Arial, sans-serif;
+                      fill: currentColor;
+                    }
+                  </style>
+                </defs>
+                <rect width="640" height="360" fill="none" />
+                <!-- Lifelines -->
+                <text class="t" x="60" y="30">Cliente</text>
+                <line x1="80" y1="40" x2="80" y2="330" class="life" />
+                <text class="t" x="200" y="30">WebApp</text>
+                <line x1="220" y1="40" x2="220" y2="330" class="life" />
+                <text class="t" x="360" y="30">Servicio</text>
+                <line x1="380" y1="40" x2="380" y2="330" class="life" />
+                <text class="t" x="520" y="30">Repositorio</text>
+                <line x1="540" y1="40" x2="540" y2="330" class="life" />
+                <!-- Mensajes -->
+                <line
+                  x1="80"
+                  y1="80"
+                  x2="220"
+                  y2="80"
+                  stroke="currentColor"
+                  marker-end="url(#arrow)"
+                />
+                <text class="t" x="100" y="70">enviarFormulario()</text>
+                <line
+                  x1="220"
+                  y1="120"
+                  x2="380"
+                  y2="120"
+                  stroke="currentColor"
+                  marker-end="url(#arrow)"
+                />
+                <text class="t" x="240" y="110">crearReclamo()</text>
+                <line
+                  x1="380"
+                  y1="160"
+                  x2="540"
+                  y2="160"
+                  stroke="currentColor"
+                  marker-end="url(#arrow)"
+                />
+                <text class="t" x="400" y="150">guardar()</text>
+                <line
+                  x1="380"
+                  y1="200"
+                  x2="220"
+                  y2="200"
+                  stroke="currentColor"
+                  marker-end="url(#arrow)"
+                />
+                <text class="t" x="280" y="190">ok(id)</text>
+                <line
+                  x1="220"
+                  y1="240"
+                  x2="80"
+                  y2="240"
+                  stroke="currentColor"
+                  marker-end="url(#arrow)"
+                />
+                <text class="t" x="120" y="230">confirmación</text>
+                <defs>
+                  <marker
+                    id="arrow"
+                    viewBox="0 0 10 10"
+                    refX="9"
+                    refY="5"
+                    markerWidth="6"
+                    markerHeight="6"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" />
+                  </marker>
+                </defs>
+              </svg>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PROCESO MENTAL DE MODELADO -->
+    <section id="proceso" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4" data-aos="zoom-in">
+          <h2 class="section-title display-6">
+            Proceso mental de modelado (paso a paso)
+          </h2>
+          <p class="text-center">
+            Del problema difuso al modelo claro y accionable.
+          </p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="surface p-4 p-md-5" data-aos="fade-up">
+              <div class="step mb-4">
+                <div class="step-badge">1</div>
+                <h5>Entender el problema (lenguaje de negocio)</h5>
+                <ul class="mb-0 text-process">
+                  <li>Conversá con usuarios y dueños del proceso.</li>
+                  <li>
+                    Escribí objetivos en términos de negocio, no de pantallas ni
+                    tablas.
+                  </li>
+                  <li>
+                    <em>Ejemplo:</em> “Un cliente registra un reclamo y le da
+                    seguimiento”.
+                  </li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">2</div>
+                <h5>Definir alcance con Casos de Uso</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Actores, objetivos, escenarios principales y alternos.
+                  </li>
+                  <li>Priorizá MVP vs. posteriores.</li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">3</div>
+                <h5>Glosario y conceptos (Modelo de Dominio – Clases)</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Entidades, valores, enumeraciones, relaciones y
+                    cardinalidades.
+                  </li>
+                  <li>
+                    Reglas: p. ej., “un Reclamo siempre tiene un Cliente”.
+                  </li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">4</div>
+                <h5>Definir procesos clave (Actividades)</h5>
+                <ul class="mb-0 text-process">
+                  <li>Flujo ideal + excepciones.</li>
+                  <li>
+                    Swimlanes para responsabilidades (Cliente, Web, Servicio,
+                    Agente).
+                  </li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">5</div>
+                <h5>Bajar a interacciones críticas (Secuencia)</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Mensajes entre UI, servicios, repositorios, notificadores.
+                  </li>
+                  <li>Definir firmas de métodos y datos que viajan (DTOs).</li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">6</div>
+                <h5>Validar con negocio y equipo</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Walkthroughs con ejemplos; ajustar hasta entendimiento
+                    común.
+                  </li>
+                </ul>
+              </div>
+              <div class="step mb-4">
+                <div class="step-badge">7</div>
+                <h5>Trazabilidad y criterios de aceptación</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Cada caso de uso → historias de usuario → criterios
+                    medibles.
+                  </li>
+                </ul>
+              </div>
+              <div class="step mb-2">
+                <div class="step-badge">8</div>
+                <h5>(Opcional) Pasar al diseño técnico</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    Componentes, paquetes, APIs, despliegue (si aporta en esta
+                    etapa).
+                  </li>
+                </ul>
+              </div>
+              <div class="step mt-4">
+                <div class="step-badge">9</div>
+                <h5>Iterar liviano</h5>
+                <ul class="mb-0 text-process">
+                  <li>
+                    “Just enough UML”: lo mínimo para decidir bien y comunicar
+                    claro.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4">
+      <div class="container">
+        <div class="row align-items-center g-3">
+          <div class="col-md-8">
+            <div class="small">
+              <span class="me-3"
+                ><i class="bi bi-mortarboard me-1"></i
+                ><strong>Carrera:</strong>
+                <span id="carrera"
+                  >Tecnicatura Superior en Desarrollo de Software</span
+                ></span
+              >
+              <span class="me-3"
+                ><i class="bi bi-calendar2-week me-1"></i
+                ><strong>Cuatrimestre:</strong>
+                <span id="cuatrimestre">2025 • 2°</span></span
+              >
+              <span class="me-3"
+                ><i class="bi bi-book me-1"></i><strong>Materia:</strong>
+                <span id="materia">Modelado de Software</span></span
+              >
+              <span class="d-block d-md-inline"
+                ><i class="bi bi-person me-1"></i><strong>Alumno:</strong>
+                <span id="alumno">José Luis Galvis</span></span
+              >
+            </div>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <a href="#hero" class="btn btn-sm btn-outline-secondary border-soft"
+              ><i class="bi bi-arrow-up"></i> Arriba</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
