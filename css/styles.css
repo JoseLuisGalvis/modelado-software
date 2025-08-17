@@ -35,6 +35,18 @@ body {
   font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto,
     "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
 }
+
+.navbar {
+  position: fixed !important;
+  top: 0;
+  width: 100%;
+  max-width: 100vw;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  overflow-x: hidden;
+}
+
 .navbar,
 .dropdown-menu {
   background: var(--card) !important;
