@@ -34,3 +34,19 @@ toggle.addEventListener("click", (e) => {
 
 // AOS (puedes dejarlo igual)
 AOS.init({ once: true, duration: 700, offset: 60 });
+
+// Bloquear clic derecho
+document.addEventListener("contextmenu", function (e) {
+  e.preventDefault();
+  alert("⚠️ Acción deshabilitada en esta página.");
+});
+
+// Cerrar el menú al hacer clic en un enlace
+document.querySelectorAll(".navbar-nav .nav-link").forEach((link) => {
+  link.addEventListener("click", () => {
+    const navbar = document.querySelector(".navbar-collapse");
+    if (navbar.classList.contains("show")) {
+      new bootstrap.Collapse(navbar).toggle();
+    }
+  });
+});
