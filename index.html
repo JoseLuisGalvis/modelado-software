@@ -64,6 +64,9 @@
             <li class="nav-item">
               <a class="nav-link" href="#proceso">Proceso Mental</a>
             </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#plantilla">Plantilla</a>
+            </li>
             <!-- Icono Dark Mode -->
             <li class="nav-item ms-3">
               <!-- Botón dark/light -->
@@ -995,6 +998,239 @@
                     claro.
                   </li>
                 </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---  PLANTILLA  -->
+    <section class="py-5 bg-body-tertiary" id="plantilla">
+      <div class="container">
+        <div class="text-center mb-4" data-aos="zoom-in">
+          <h2 class="section-title display-6">Plantilla de Caso de Uso</h2>
+          <p class="text-center">
+            Estructura completa para especificar cada caso de uso con todos sus
+            detalles.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-11">
+            <div class="surface p-4" data-aos="fade-up">
+              <!-- Tabla de Plantilla -->
+              <div class="table-responsive mb-4">
+                <table class="table table-hover">
+                  <thead class="table-light">
+                    <tr>
+                      <th style="width: 25%">Campo</th>
+                      <th style="width: 75%">Para qué sirve</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Caso de Uso ID</strong></td>
+                      <td>
+                        Identificador único del caso de uso (ej.
+                        <em>PT001</em>). Facilita la trazabilidad y el orden en
+                        el proyecto.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Caso de Uso Nombre</strong></td>
+                      <td>
+                        Nombre descriptivo del caso de uso. Debe ser claro,
+                        conciso y representar la acción principal (ej.
+                        <em>Pedir Taxi</em>).
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Creado por / Última actualización por</strong>
+                      </td>
+                      <td>
+                        Indica quién elaboró la versión inicial y quién hizo la
+                        última modificación. Útil para control de cambios.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong
+                          >Fecha de creación / Fecha última
+                          actualización</strong
+                        >
+                      </td>
+                      <td>
+                        Permite llevar registro de la evolución del caso de uso
+                        en el tiempo.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Actor</strong></td>
+                      <td>
+                        Es el rol que interactúa con el sistema (puede ser
+                        primario o secundario). Ejemplo: <em>Taxista</em>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Descripción</strong></td>
+                      <td>
+                        Breve párrafo explicando qué hace el caso de uso, cuál
+                        es el objetivo principal y en qué contexto ocurre.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Precondiciones</strong></td>
+                      <td>
+                        Situaciones que deben cumplirse antes de iniciar el caso
+                        de uso (ej. <em>debe existir un taxi disponible</em>).
+                        Garantizan que el flujo pueda empezar.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Disparador (Trigger)</strong></td>
+                      <td>
+                        Evento que inicia el caso de uso. Ejemplo:
+                        <em>El cliente abre la app y presiona "Pedir Taxi"</em>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Entradas / Datos requeridos</strong></td>
+                      <td>
+                        Información que el actor debe proporcionar. Ejemplo:
+                        <em>Ubicación de recogida</em>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Salidas / Resultados esperados</strong></td>
+                      <td>
+                        Qué devuelve el sistema al finalizar el caso de uso.
+                        Ejemplo: <em>Número de taxi asignado</em>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Postcondiciones</strong></td>
+                      <td>
+                        Situaciones que deben cumplirse una vez que el caso de
+                        uso termina (ej.
+                        <em>el taxi queda asignado al taxista</em>). Representan
+                        el estado final alcanzado.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Prioridad</strong></td>
+                      <td>
+                        Define la importancia relativa del caso de uso para el
+                        sistema o negocio (alta, media, baja). Ayuda a
+                        planificar desarrollo.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Frecuencia de uso</strong></td>
+                      <td>
+                        Indica con qué regularidad se espera que se ejecute (ej.
+                        <em>a demanda</em>, <em>diario</em>,
+                        <em>frecuente</em>). Apoya estimaciones de carga y
+                        pruebas.
+                      </td>
+                    </tr>
+                    <tr class="table-warning">
+                      <td><strong>Flujo Normal</strong></td>
+                      <td>
+                        Secuencia principal de pasos que siguen el actor y el
+                        sistema cuando todo ocurre sin errores ni excepciones.
+                        Es el camino "feliz" o estándar.
+                      </td>
+                    </tr>
+                    <tr class="table-info">
+                      <td><strong>Flujos Alternativos</strong></td>
+                      <td>
+                        Caminos distintos al flujo normal, disparados por
+                        decisiones del actor o condiciones diferentes. Ejemplo:
+                        <em>el taxi no está disponible</em>.
+                      </td>
+                    </tr>
+                    <tr class="table-danger">
+                      <td><strong>Excepciones</strong></td>
+                      <td>
+                        Situaciones de error que hacen que el caso de uso no
+                        pueda completarse. Ejemplo:
+                        <em>el taxista cancela la operación</em>.
+                      </td>
+                    </tr>
+                    <tr class="table-success">
+                      <td>
+                        <strong
+                          >Includes
+                          (<code>&lt;&lt;include&gt;&gt;</code>)</strong
+                        >
+                      </td>
+                      <td>
+                        Lista de casos de uso que son invocados obligatoriamente
+                        por este caso de uso (comportamientos comunes).
+                      </td>
+                    </tr>
+                    <tr class="table-secondary">
+                      <td>
+                        <strong
+                          >Extends (<code>&lt;&lt;extend&gt;&gt;</code>)</strong
+                        >
+                      </td>
+                      <td>
+                        Lista de casos de uso que se ejecutan de forma opcional
+                        bajo ciertas condiciones dentro del flujo.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Puntos de extensión</strong></td>
+                      <td>
+                        Lugares específicos en el flujo donde se pueden conectar
+                        casos de uso extendidos.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Reglas de Negocio</strong></td>
+                      <td>
+                        Condiciones lógicas o normativas que se deben cumplir.
+                        Ejemplo:
+                        <em
+                          >un cliente no puede pedir más de un taxi a la vez</em
+                        >.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Requerimientos Especiales</strong></td>
+                      <td>
+                        Reglas, restricciones técnicas o no funcionales
+                        asociados al caso de uso (ej.
+                        <em>respuesta en menos de 2 segundos</em>).
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Suposiciones</strong></td>
+                      <td>
+                        Condiciones que se asumen como verdaderas para que el
+                        caso funcione, aunque no siempre se puedan garantizar.
+                        Ejemplo: <em>el cliente tiene internet disponible</em>.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Notas</strong></td>
+                      <td>
+                        Información adicional, aclaraciones o decisiones de
+                        modelado que no encajan en otros campos.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Referencias</strong></td>
+                      <td>
+                        Documentos externos, normas o diagramas relacionados con
+                        este caso de uso.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </div>
           </div>

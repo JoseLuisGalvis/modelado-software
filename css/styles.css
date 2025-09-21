@@ -103,6 +103,35 @@ body.dark #definiciones .text-center {
   color: #fff;
 }
 
+/* Dark mode para la sección Plantilla */
+body.dark #plantilla {
+  color: #fff; /* texto por defecto */
+}
+
+body.dark #plantilla table {
+  background: var(--card);
+  color: #fff;
+  border-color: var(--border);
+}
+
+body.dark #plantilla th,
+body.dark #plantilla td {
+  background: var(--card);
+  color: #fff;
+  border-color: var(--border);
+}
+
+/* Si querés oscurecer el encabezado */
+body.dark #plantilla thead {
+  background: #1c1f25 !important;
+  color: #fff;
+}
+
+/* Hover de filas en dark mode */
+body.dark #plantilla .table-hover tbody tr:hover {
+  background-color: #2b3035;
+}
+
 body.dark footer {
   color: #fff !important;
 }
